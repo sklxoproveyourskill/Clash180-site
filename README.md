@@ -2,16 +2,17 @@
 
 Version web compilée du prototype CLASH180, avec Air Hockey contre trois niveaux d’IA.
 
-Sources : https://github.com/sklxoproveyourskill/Clash180
-Commit source : 4736a9f60935acfb255f026fb15499d1d2f03bde
+Site : https://sklxoproveyourskill.github.io/Clash180-site/
+Sources privées : https://github.com/sklxoproveyourskill/Clash180
+Commit source : 54e94ec321d5db3fd235075af5413c8d20f3936a
 
-Ce dépôt contient le contenu de `dist/`, les polices, les icônes, le manifest PWA et le service worker. Les fichiers sont destinés à un hébergement statique HTTPS à la racine d’un domaine. L’hébergement n’est pas activé par la création de ce dépôt. Un déploiement dans un sous-répertoire requiert une configuration adaptée de la base Vite et des chemins PWA dans le dépôt source.
+Ce dépôt public contient uniquement la version web compilée, les polices, les icônes, le manifest PWA et le service worker. GitHub Pages publie la branche main depuis la racine du dépôt. La compilation est configurée pour le chemin /Clash180-site/.
 
 ## Mise à jour
 
-1. Modifier et tester le projet dans le dépôt Clash180.
-2. Exécuter `npm.cmd ci` puis `npm.cmd run build` dans ce projet.
-3. Synchroniser le contenu généré de `dist/` vers ce dépôt, en conservant ce README et `.git` et en retirant les anciens fichiers générés devenus inutiles.
-4. Actualiser la référence du commit source, puis créer un commit et l’envoyer sur GitHub.
+1. Modifier et tester le projet dans le dépôt source Clash180.
+2. Exécuter `npm.cmd ci`, `npm.cmd run build:pages` puis `npm.cmd run test:pages` dans ce projet.
+3. Synchroniser le contenu généré de `dist-pages/` vers ce dépôt, en conservant le README, `.nojekyll` et `.git`, et en retirant les anciens fichiers générés devenus inutiles.
+4. Actualiser la référence du commit source, créer un commit puis l’envoyer sur main. GitHub Pages déclenche le déploiement.
 
-Ne pas modifier les fichiers JavaScript compilés à la main.
+Ne pas modifier les fichiers JavaScript compilés à la main. Le build standard `dist/` cible la racine d’un domaine et ne convient pas à cette adresse GitHub Pages.
