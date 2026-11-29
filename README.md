@@ -4,7 +4,7 @@ Version web compilée du prototype CLASH180, avec Air Hockey contre trois niveau
 
 Site : https://sklxoproveyourskill.github.io/Clash180-site/
 Sources privées : https://github.com/sklxoproveyourskill/Clash180
-Commit source : 2b3b0909ab02afd5f1670936caae399792bff721
+Commit source : 04c04f932f681e094968f2a29ffc24f5c03d79b8
 
 Ce dépôt public contient uniquement la version web compilée, les polices, les icônes, le manifest PWA et le service worker. GitHub Pages publie la branche main depuis la racine du dépôt. La compilation est configurée pour le chemin /Clash180-site/.
 
